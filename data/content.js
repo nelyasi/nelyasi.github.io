@@ -147,6 +147,12 @@ window.VIDEOS = [
     title:   "Investigation of open quantum batteries and using IBM quantum computers to simulate them",
     meta:    "QSD2023",
   },
+    {
+    type:    "youtube",
+    videoId: "QT7sSTUBJfI",
+    title:   "Emulation of Optically Interconnected Quantum Data Centers Topologies for Cost–Fidelity Benchmarking",
+    meta:    "OFC 2026 . Optical Fiber Communication Conference",
+  },
   // ── ADD a YouTube talk:
   // {
   //   type:    "youtube",
