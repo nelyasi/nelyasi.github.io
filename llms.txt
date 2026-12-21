@@ -1,0 +1,43 @@
+# Seyed Navid Elyasi
+
+> Seyed Navid Elyasi (also cited as S. N. Elyasi) is a PhD student at Chalmers University of Technology, Gothenburg, Sweden (Department of Electrical Engineering, Communication, Antennas and Optical Networks division) and a member of the Wallenberg Centre for Quantum Technology (WACQT). He researches distributed quantum computing and optically interconnected quantum data centers.
+
+Research topics: distributed quantum computing; quantum data centers; quantum networks; entanglement distribution and entanglement purification; error suppression for remote gates; noise in quantum transduction and optical fibre links; emulation of distributed quantum algorithms on real quantum hardware (IBM Quantum); open quantum systems and quantum batteries.
+
+- Contact: elyasi@chalmers.se
+- ORCID: https://orcid.org/0009-0008-2562-9039
+- Supervisors: Rui Lin and Paolo Monti (Chalmers University of Technology)
+
+## Profiles
+
+- [Website](https://nelyasi.github.io/)
+- [ORCID](https://orcid.org/0009-0008-2562-9039)
+- [Google Scholar](https://scholar.google.com/citations?user=Osr5xScAAAAJ)
+- [Chalmers staff page](https://www.chalmers.se/en/persons/elyasi/)
+- [Chalmers Research publications](https://research.chalmers.se/en/person/elyasi)
+- [ResearchGate](https://www.researchgate.net/profile/Navid-Elyasi)
+- [GitHub](https://github.com/nelyasi)
+- [LinkedIn](https://www.linkedin.com/in/navid-elyasi-49063922b/)
+- [OpenAlex](https://openalex.org/A5094178432)
+
+## Publications
+
+- [Circuit-Aware Calibration-Driven Adaptive Entanglement Purification for Optical Quantum Data Centers](https://doi.org/10.48550/arXiv.2612.23243): S. N. Elyasi, S. Bahrani, S. Pouryousef, R. Wang, D. Simeonidou, P. Monti, R. Lin. arXiv:2612.23243, 2026 (accepted for oral presentation at OFC 2027).
+- [Experimental Quantification of Layered Error Suppression in Fiber-Interconnected Quantum Data Centers](https://doi.org/10.1364/ECEOC.2026.Tu3_I5): S. N. Elyasi, S. Bahrani, R. Wang, D. Simeonidou, P. Monti, R. Lin. European Conference on Optical Communication (ECOC), Málaga, 2026.
+- [GsOQDC: A GUI-Driven Interactive Framework for End-to-End Simulation of Optical Quantum Data Centers](https://doi.org/10.1364/ECEOC.2026.Tu2_EX6): S. N. Elyasi, S. Bahrani, R. Wang, D. Simeonidou, P. Monti, R. Lin. European Conference on Optical Communication (ECOC), Málaga, 2026 (demo).
+- [Framework for Quantum Data Center Emulation Using Digital Quantum Computers](https://doi.org/10.1364/JOCN.600757): S. N. Elyasi, P. Monti, J. Li, R. Lin. Journal of Optical Communications and Networking, 18(9), 981–991, 2026.
+- [Emulation of Optically Interconnected Quantum Data Center Topologies for Cost–Fidelity Benchmarking](https://doi.org/10.1364/OFC.2026.Tu3K.4): S. N. Elyasi, S. M. Ahmadian, R. Lin, P. Monti. Optical Fiber Communication Conference (OFC), Los Angeles, 2026.
+- [Feasibility of Distributed Measurement-Based Quantum Computing in Quantum Data Centers](https://doi.org/10.1364/QUANTUM.2026.QM2C.4): S. N. Elyasi, R. Lin, P. Monti. Optica Quantum 2.0 Conference, Glasgow, 2026.
+- [Impact of Delay and Measurement Error on Remote Gate Fidelity in Quantum Data Centers](https://doi.org/10.1364/QUANTUM.2026.QTh3A.24): S. N. Elyasi, R. Lin, P. Monti. Optica Quantum 2.0 Conference, Glasgow, 2026.
+- [Toward Quantum Data Centers: Noise Evaluation of Fiber-Based Interconnects Through Distributed Algorithm Emulation](https://doi.org/10.1109/ECOC66593.2025.11263345): S. N. Elyasi, S. M. Ahmadian, J. Li, P. Monti, R. Lin. European Conference on Optical Communication (ECOC), pp. 1–4, 2025.
+- [Experimental Simulation of Daemonic Work Extraction in Open Quantum Batteries on a Digital Quantum Computer](https://doi.org/10.1088/2058-9565/adae2d): S. N. Elyasi, M. A. C. Rossi, M. G. Genoni. Quantum Science and Technology, 10(2), 025017, 2025.
+- [Implementing Direct Three-Tangle Measurement of Tripartite GHZ States on IBM Quantum Platforms](https://doi.org/10.1007/s11128-024-04635-z): S. N. Elyasi, M. Yahyavi, N. Karimi. Quantum Information Processing, 24(1), 26, 2025.
+- [Waveguide Evanescent Field Fluorescence Microscopy Images of Osteoblast Cells: The Effect of Trypsin and Image Processing Using TrackMate](https://doi.org/10.1002/jemt.24766): A. Hassanzadeh, S. N. Elyasi, S. Salih, S. S. Abdulkareem, S. R. Saeed. Microscopy Research and Technique, 88(5), 1326–1334, 2025.
+- [Sensitive Surface Plasmon Resonance Biosensor by Optimized Carboxylate Functionalized Carbon Nanotubes/Chitosan for Amlodipine Detecting](https://doi.org/10.1016/j.talanta.2024.126249): H. Nasiri, K. Abbasian, M. Salahandish, S. N. Elyasi. Talanta, 276, 126249, 2024.
+- [Implementation and Measurement of Quantum Entanglement Using IBM Quantum Platforms](https://doi.org/10.1088/1402-4896/ad3518): N. Karimi, S. N. Elyasi, M. Yahyavi. Physica Scripta, 99(4), 045121, 2024.
+
+## Software
+
+- [QNEST](https://github.com/nelyasi/QNEST): Quantum Network End-to-End Simulation Toolkit for optical quantum data centers (ECOC 2026 demo).
+- [QdcEm](https://github.com/nelyasi/QdcEm): emulation of quantum data centers on single-chip quantum computers (JOCN 2026).
+- [BatSim](https://github.com/nelyasi/OQB-implementation---Batsim): daemonic work extraction in open quantum batteries on IBM Quantum (Quantum Sci. Technol. 2025).
