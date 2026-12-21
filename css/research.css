@@ -1,0 +1,43 @@
+.academic-content {
+  max-width: 880px;
+  padding-top: 3rem;
+  padding-bottom: 4.5rem;
+}
+
+.academic-lede,
+.research-topic > p {
+  color: var(--text-dim);
+  margin-bottom: 1rem;
+}
+
+.academic-lede {
+  font-size: 1.1rem;
+}
+
+.academic-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem 1.25rem;
+  margin: 1rem 0 1.75rem;
+  font-size: .9rem;
+}
+
+.academic-lede a,
+.academic-links a {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+.research-topic {
+  padding: 1.75rem 0 .5rem;
+}
+
+.research-topic h2 {
+  margin-bottom: .85rem;
+}
+
+.pub-group {
+  padding: 0;
+  margin-bottom: 2rem;
+  border-top: 0;
+}

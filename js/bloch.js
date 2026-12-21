@@ -6,6 +6,7 @@
   const cv = document.getElementById('bloch-canvas');
   if (!cv) return;
   const c = cv.getContext('2d');
+  if (!c) return;
   const W = 500, H = 500, ox = 250, oy = 250, R = 185, TX = 0.40;
   let t = 0;
 
@@ -173,9 +174,34 @@
     c.beginPath(); c.arc(o.px, o.py, 3.5, 0, Math.PI * 2);
     c.fillStyle = 'rgba(99,179,255,0.55)'; c.fill();
 
-    t += 0.010;
-    requestAnimationFrame(frame);
   }
 
-  frame();
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let visible = false;
+  let request = 0;
+  let lastFrame;
+
+  function animate(now) {
+    if (lastFrame !== undefined) t += Math.min(now - lastFrame, 50) * 0.0006;
+    lastFrame = now;
+    frame();
+    request = requestAnimationFrame(animate);
+  }
+
+  function updateAnimation() {
+    cancelAnimationFrame(request);
+    lastFrame = undefined;
+    if (!visible) return;
+    if (reducedMotion.matches) {
+      frame();
+      return;
+    }
+    request = requestAnimationFrame(animate);
+  }
+
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    updateAnimation();
+  }).observe(cv);
+  reducedMotion.addEventListener('change', updateAnimation);
 })();

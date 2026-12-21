@@ -11,6 +11,8 @@ Research topics: distributed quantum computing; quantum data centers; quantum ne
 ## Profiles
 
 - [Website](https://nelyasi.github.io/)
+- [Research on distributed quantum computing](https://nelyasi.github.io/research/)
+- [Publications, preprints and code](https://nelyasi.github.io/publications/)
 - [ORCID](https://orcid.org/0009-0008-2562-9039)
 - [Google Scholar](https://scholar.google.com/citations?user=Osr5xScAAAAJ)
 - [Chalmers staff page](https://www.chalmers.se/en/persons/elyasi/)

@@ -1,6 +1,6 @@
 /* ============================================================
    js/render.js  —  DOM rendering for all dynamic sections
-   Reads from window.PUBLICATIONS / PROJECTS / GALLERY / VIDEOS
+   Reads the gallery, video, and review data
    defined in data/content.js
    ============================================================ */
 
@@ -17,83 +17,6 @@ function observeFadeUps() {
 
   document.querySelectorAll('.fade-up:not(.visible)').forEach(el => ob.observe(el));
 }
-
-
-/* ── Publications ───────────────────────────────────────────── */
-(function () {
-  const cont = document.getElementById('pub-list');
-  if (!cont) return;
-
-  function render(yearFilter) {
-    cont.innerHTML = '';
-    const years = [...new Set(PUBLICATIONS.map(p => p.year))].sort((a, b) => b - a);
-    let n = PUBLICATIONS.length;
-
-    years.forEach(yr => {
-      const items = PUBLICATIONS.filter(p =>
-        p.year === yr && (yearFilter === 'all' || p.year === +yearFilter)
-      );
-      if (!items.length) return;
-
-      // Year heading
-      const ye = document.createElement('div');
-      ye.className = 'pub-year fade-up';
-      ye.textContent = yr;
-      cont.appendChild(ye);
-
-      items.forEach(pub => {
-        const row = document.createElement('div');
-        row.className = 'pub-row fade-up';
-        row.innerHTML = `
-          <span class="pub-n">[${n--}]</span>
-          <div>
-            <div class="pub-title">${pub.title}</div>
-            <div class="pub-authors">${pub.authors}</div>
-            <div class="pub-venue">${pub.venue}</div>
-            ${pub.url
-              ? `<a href="${pub.url}" class="pub-link" target="_blank" rel="noopener">View Publication →</a>`
-              : ''}
-          </div>`;
-        cont.appendChild(row);
-      });
-    });
-
-    observeFadeUps();
-  }
-
-  render('all');
-
-  document.querySelectorAll('.pf').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.pf').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      render(btn.dataset.year);
-    });
-  });
-})();
-
-
-/* ── Projects ───────────────────────────────────────────────── */
-(function () {
-  const grid = document.getElementById('proj-grid');
-  if (!grid) return;
-
-  PROJECTS.forEach(p => {
-    const card = document.createElement('div');
-    card.className = 'proj-card fade-up';
-    card.innerHTML = `
-      <div class="proj-type">${p.type}</div>
-      <div class="proj-name">${p.name}</div>
-      <div class="proj-desc">${p.desc}</div>
-      <div class="proj-tags">${p.tags.map(t => `<span>${t}</span>`).join('')}</div>
-      ${p.url
-        ? `<a href="${p.url}" class="proj-link" target="_blank" rel="noopener">View on GitHub →</a>`
-        : `<span class="proj-link" style="color:var(--text-ghost);cursor:default;">Coming soon</span>`}`;
-    grid.appendChild(card);
-  });
-
-  observeFadeUps();
-})();
 
 
 /* ── Gallery ────────────────────────────────────────────────── */

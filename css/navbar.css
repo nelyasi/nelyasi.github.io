@@ -55,7 +55,9 @@
 }
 
 .nav-links a:hover,
-.nav-links a.active {
+.nav-links a.active,
+.nav-links a[aria-current="page"],
+.nav-mobile a[aria-current="page"] {
   color:   var(--gold);
   opacity: 1;
 }
@@ -96,6 +98,8 @@
   border-top:     1px solid var(--border);
   padding:        1rem 2rem;
   gap:            1rem;
+  max-height:     calc(100dvh - 58px);
+  overflow-y:     auto;
 }
 .nav-mobile.open { display: flex; }
 
@@ -107,7 +111,7 @@
   text-transform: uppercase;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 1040px) {
   .nav-links,
   .nav-dirac  { display: none; }
   .hamburger  { display: block; }

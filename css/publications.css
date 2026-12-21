@@ -4,6 +4,7 @@
 
 /* ── Filter buttons ── */
 .pub-filters { display: flex; gap: .4rem; margin-bottom: 2.2rem; flex-wrap: wrap; }
+.pub-filters[hidden] { display: none; }
 
 .pf {
   font-family:    var(--mono);
@@ -36,28 +37,21 @@
 }
 .pub-year:first-child { margin-top: 0; }
 
-/* ── Publication row ── */
-.pub-row {
-  padding:               1rem 0;
-  border-bottom:         1px solid rgba(26, 86, 219, .07);
-  display:               grid;
-  grid-template-columns: 28px 1fr;
-  gap:                   0 1rem;
+.publication {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
 }
 
-.pub-n {
-  font-family: var(--mono);
-  font-size:   .6rem;
-  color:       var(--text-ghost);
-  padding-top: 4px;
-}
-
-.pub-title  { font-size: 1rem; font-weight: 500; color: #1a1a2e; margin-bottom: .2rem; line-height: 1.4; }
+.publication-highlights { list-style: none; margin: .45rem 0 1rem; }
+.publication-links { display: flex; flex-wrap: wrap; gap: .25rem .5rem; }
+.publication-summary { margin-top: .3rem; color: var(--text-dim); font-size: .95rem; }
+.pub-title  { font-size: 1.04rem; font-weight: 500; color: #1a1a2e; margin-bottom: .2rem; line-height: 1.4; }
 .pub-authors { font-size: .9rem; color: var(--text-dim); margin-bottom: .12rem; }
 .pub-venue   { font-size: .85rem; color: var(--text-mute); font-style: italic; }
 
 .pub-link {
   display:        inline-block;
+  overflow-wrap:  anywhere;
   margin-top:     .45rem;
   font-family:    var(--mono);
   font-size:      .6rem;

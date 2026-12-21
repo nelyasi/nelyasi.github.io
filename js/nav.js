@@ -6,23 +6,32 @@
 const progressBar = document.getElementById('progress-bar');
 window.addEventListener('scroll', () => {
   if (!progressBar) return;
-  const pct = window.scrollY / (document.body.scrollHeight - window.innerHeight) * 100;
+  const scrollDistance = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = scrollDistance > 0 ? window.scrollY / scrollDistance * 100 : 0;
   progressBar.style.width = pct + '%';
 });
 
 /* ── Mobile hamburger ── */
-document.getElementById('hamburger').addEventListener('click', () => {
-  document.getElementById('nav-mobile').classList.toggle('open');
+const menuButton = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('nav-mobile');
+
+function setMenuOpen(open) {
+  mobileMenu.classList.toggle('open', open);
+  menuButton.setAttribute('aria-expanded', String(open));
+}
+
+menuButton.addEventListener('click', () => {
+  setMenuOpen(!mobileMenu.classList.contains('open'));
 });
 
 document.querySelectorAll('.nav-mobile a').forEach(a => {
   a.addEventListener('click', () => {
-    document.getElementById('nav-mobile').classList.remove('open');
+    setMenuOpen(false);
   });
 });
 
 /* ── Active nav link on scroll ── */
-const navLinks = document.querySelectorAll('.nav-links a');
+const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
 
 document.querySelectorAll('section[id], header[id]').forEach(section => {
   new IntersectionObserver(entries => {
