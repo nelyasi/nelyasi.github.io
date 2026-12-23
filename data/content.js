@@ -34,6 +34,12 @@ window.GALLERY = [
 window.VIDEOS = [
   {
     type:    "youtube",
+    videoId: "J4VQz46cTQQ",
+    title:   "Residual ZZ coupling as a thermodynamic resource for daemonic work extraction from a quantum battery",
+    meta:    "Animated explainer · 2026 · arXiv:2612.34673",
+  },
+  {
+    type:    "youtube",
     videoId: "are6Ra75Zs4",
     title:   "Toward Quantum Data Centers: Noise Evaluation of Fiber-Based Interconnects Through Distributed Algorithm Emulation",
     meta:    "ECOC 2025 · European Conference on Optical Communications",
